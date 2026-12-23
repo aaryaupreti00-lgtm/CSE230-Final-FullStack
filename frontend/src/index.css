@@ -1,0 +1,97 @@
+body { 
+  margin: 0; 
+  min-height: 100vh; 
+  font-family: 'Segoe UI', Ubuntu, sans-serif; 
+  color: #4a3b5c;
+  background: linear-gradient(135deg, #ffe4f0, #e9defc); 
+}
+
+.card { 
+  background: #fff; 
+  max-width: 360px; 
+  margin: 60px auto; 
+  padding: 28px; 
+  border-radius: 24px;
+  box-shadow: 0 10px 30px rgba(155, 114, 207, 0.25); 
+  text-align: center; 
+}
+
+.wide { 
+  max-width: 700px; 
+}
+
+h1, h2 { 
+  color: #8a5cc2; 
+}
+
+input, textarea { 
+  display: block; 
+  width: 100%; 
+  box-sizing: border-box; 
+  margin: 10px 0; 
+  padding: 12px;
+  border: 2px solid #eadcf8; 
+  border-radius: 14px; 
+  font: inherit; 
+}
+
+button { 
+  background: #e779ac; 
+  color: #fff; 
+  border: 0; 
+  border-radius: 999px; 
+  padding: 10px 22px;
+  margin: 4px; 
+  font: inherit; 
+  cursor: pointer; 
+}
+
+button:disabled { 
+  opacity: 0.6; 
+}
+
+a { 
+  color: #8a5cc2; 
+}
+
+.error { 
+  background: #ffe0e6; 
+  color: #a3264a; 
+  padding: 10px; 
+  border-radius: 12px; 
+}
+
+.grid { 
+  display: grid; 
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); 
+  gap: 14px; margin-top: 18px; 
+}
+
+.task { 
+  background: #fdf3f9; 
+  border: 2px solid #f6d5e8; 
+  border-radius: 18px; 
+  padding: 14px; 
+  overflow-wrap: anywhere; 
+}
+
+.done { 
+  background: #f1eafd; 
+  opacity: 0.75; 
+}
+
+.done h3 { 
+  text-decoration: line-through; 
+}
+
+.skeleton { 
+  height: 70px; 
+  margin: 12px 0; 
+  border-radius: 18px; 
+  background: #eadcf8; 
+  animation: pulse 1s infinite alternate; 
+}
+
+@keyframes pulse { 
+  to { opacity: 0.4; } 
+}
